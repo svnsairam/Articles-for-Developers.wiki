@@ -1,4 +1,4 @@
-[How to overcome the depression?](https://medium.com/better-programming/why-depression-is-becoming-an-issue-for-software-engineers-and-how-to-deal-with-it-8478f361033d)
+## [How to overcome the depression?](https://medium.com/better-programming/why-depression-is-becoming-an-issue-for-software-engineers-and-how-to-deal-with-it-8478f361033d)
 
 Well paid jobs, cool work offices, free snacks and gaming areas, the benefit of working from anywhere, a super high demand market, no need for B. Tech, and the list goes on.
 Sounds really like a dream job, right?
