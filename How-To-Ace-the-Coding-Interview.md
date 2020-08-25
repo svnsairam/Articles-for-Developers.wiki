@@ -1,4 +1,4 @@
-# [Source of the article](https://medium.com/better-programming/how-to-ace-the-coding-interview-by-an-ex-facebook-interviewer-9c163a845d05)
+## [How To Ace the Coding Interview](https://medium.com/better-programming/how-to-ace-the-coding-interview-by-an-ex-facebook-interviewer-9c163a845d05)
 
 Last year, I spent countless hours interviewing engineering candidates for positions at Facebook.
 Having now been on both sides of the interview process, I’d like to help you.
